@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: center;
+    padding: 20px;
+    background-color: blueviolet;
+
+}
+#detail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#detail h2{
+    padding: 10px;
+    margin: 10px;
+}
+#detail div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 30px;
+}
+#detail form{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#detail label,input,select{
+    margin: 10px;
+
+}
+#formbtn{
+    display: flex;
+    justify-content: center;
+}
+#formbtn button{
+    margin-right: 90px;
+    margin-left: 90px;
+    padding: 10px;
+    border-radius: 10px;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    margin-bottom: 40px;
+}
+#add{
+    background-color: blueviolet;
+}
+#cancel{
+    background-color: red;
+}
+#profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+#profile h2{
+    padding: 10px;
+}
+#search{
+    text-align: center;
+    padding: 10px;
+    width: 50%;
+    margin-bottom: 20px;
+}
+table {
+    width: 90%;
+    border-collapse: collapse;
+}
+
+tr,td ,th{
+    border: 2px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: blueviolet;
+    padding: 10px;
+}
+.tb{
+    text-align: center;
+}
+.tb button{
+    padding: 4px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+}
+#del{
+    background-color: red;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>Student Management System</h1>
+    <div id="detail">
+        <h2> Enter the student details</h2>
+        <form action="">
+            <div>
+                <label for="">Name:</label>
+                <label for="">Register No:</label>
+                <label for="">Age:</label>
+                <label for="">course:</label>
+            </div>
+            <div >
+                <input type="text" id="nameform">
+                <input type="number" id="regform">
+                <input type="number" id="ageform">
+                <select name="" id="courseform">
+                    <option value="" style="display: none;"  >---select the course ---</option>
+                    <option value="Java FullStack">Java FullStack</option>
+                    <option value="Python FullStack">python FullStack</option>
+                    <option value="Dotnet FullStack">Dotnet FullStack</option>
+                </select>
+            </div>
+            
+
+        </form>
+    </div>
+    <div id="formbtn">
+        <button id="add">submit</button>
+        <button id="cancel">cancel</button>
+    </div>
+    <hr>
+    <div id="profile">
+        <h2>Student Details</h2>
+        <input type="search" id="search" placeholder="Search the Student Register No">
+        <table >
+            <thead>
+                <tr>
+                    <th>Register No</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Course</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody id="tables">
+                
+            </tbody>
+            
+    </table>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
